@@ -6,7 +6,7 @@
     "og_locale": "en_US",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab builds products that make the next step easier. Meet ImgMach, our browser-based product for images, PDFs, and print.",
+      "description": "Serious Lab builds products that make the next step easier. Meet imgmach, our browser-based product for images, PDFs, and print.",
       "skip": "Skip to content",
       "navigation": "Main navigation",
       "company_nav": "Company",
@@ -30,8 +30,8 @@
       "print_link": "Open the print file",
       "print_alt": "Poster preview with print seams and six labeled A4 sheets",
       "product_label": "Flagship product",
-      "product_body": "When a photo has to fit an upload limit, a PDF needs rearranging, or a poster is too big for one sheet, open ImgMach. Work right in your browser, with files processed on your device. Available in 14 languages.",
-      "product_link": "Explore ImgMach",
+      "product_body": "When a photo has to fit an upload limit, a PDF needs rearranging, or a poster is too big for one sheet, open imgmach. Work right in your browser, with files processed on your device. Available in 14 languages.",
+      "product_link": "Explore imgmach",
       "contact": "Contact",
       "language": "Language"
     }
@@ -43,7 +43,7 @@
     "og_locale": "ko_KR",
     "direction": "ltr",
     "copy": {
-      "description": "시리어스랩은 필요한 순간에 다음 단계를 쉽게 만드는 제품을 개발합니다. 브라우저에서 이미지·PDF·인쇄 작업을 돕는 대표 제품 ImgMach를 만나보세요.",
+      "description": "시리어스랩은 필요한 순간에 다음 단계를 쉽게 만드는 제품을 개발합니다. 브라우저에서 이미지·PDF·인쇄 작업을 돕는 대표 제품 imgmach를 만나보세요.",
       "skip": "본문으로 건너뛰기",
       "navigation": "주 메뉴",
       "company_nav": "회사",
@@ -67,8 +67,8 @@
       "print_link": "인쇄용 PDF 보기",
       "print_alt": "인쇄 경계와 A4 여섯 장의 번호가 표시된 포스터 미리보기",
       "product_label": "대표 제품",
-      "product_body": "제출할 사진의 용량을 줄여야 할 때, PDF 페이지 순서를 바꿔야 할 때, 한 장에 담기 힘든 포스터를 인쇄할 때 ImgMach를 열어보세요. 브라우저에서 바로 작업할 수 있고, 파일은 기기에서 처리됩니다. 14개 언어를 지원합니다.",
-      "product_link": "ImgMach 둘러보기",
+      "product_body": "제출할 사진의 용량을 줄여야 할 때, PDF 페이지 순서를 바꿔야 할 때, 한 장에 담기 힘든 포스터를 인쇄할 때 imgmach를 열어보세요. 브라우저에서 바로 작업할 수 있고, 파일은 기기에서 처리됩니다. 14개 언어를 지원합니다.",
+      "product_link": "imgmach 둘러보기",
       "contact": "문의하기",
       "language": "언어"
     }
@@ -80,7 +80,7 @@
     "og_locale": "ja_JP",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Labは、次の一歩を踏み出しやすくする製品を開発しています。画像、PDF、印刷をブラウザーで扱えるImgMachをご紹介します。",
+      "description": "Serious Labは、次の一歩を踏み出しやすくする製品を開発しています。画像、PDF、印刷をブラウザーで扱えるimgmachをご紹介します。",
       "skip": "本文へ移動",
       "navigation": "メインナビゲーション",
       "company_nav": "会社概要",
@@ -104,8 +104,8 @@
       "print_link": "印刷用ファイルを開く",
       "print_alt": "用紙の境界と6枚のA4用紙の番号が表示されたポスター",
       "product_label": "代表製品",
-      "product_body": "写真を容量制限内に収めたいとき、PDFのページを並べ替えたいとき、1枚に収まらないポスターを印刷したいときは、ImgMachを開いてください。ブラウザーで作業でき、ファイルは端末上で処理されます。14言語に対応しています。",
-      "product_link": "ImgMachを見る",
+      "product_body": "写真を容量制限内に収めたいとき、PDFのページを並べ替えたいとき、1枚に収まらないポスターを印刷したいときは、imgmachを開いてください。ブラウザーで作業でき、ファイルは端末上で処理されます。14言語に対応しています。",
+      "product_link": "imgmachを見る",
       "contact": "お問い合わせ",
       "language": "言語"
     }
@@ -117,7 +117,7 @@
     "og_locale": "zh_CN",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab 开发让下一步更容易的产品。了解我们的代表产品 ImgMach，在浏览器中处理图片、PDF 和打印任务。",
+      "description": "Serious Lab 开发让下一步更容易的产品。了解我们的代表产品 imgmach，在浏览器中处理图片、PDF 和打印任务。",
       "skip": "跳转到正文",
       "navigation": "主导航",
       "company_nav": "关于公司",
@@ -141,8 +141,8 @@
       "print_link": "打开打印文件",
       "print_alt": "显示拼接边界和六张 A4 纸编号的海报预览",
       "product_label": "代表产品",
-      "product_body": "需要把照片压到上传限制以内、调整 PDF 页序，或把大海报分成多页打印时，打开 ImgMach 即可在浏览器中处理。文件在你的设备上处理，支持 14 种语言。",
-      "product_link": "探索 ImgMach",
+      "product_body": "需要把照片压到上传限制以内、调整 PDF 页序，或把大海报分成多页打印时，打开 imgmach 即可在浏览器中处理。文件在你的设备上处理，支持 14 种语言。",
+      "product_link": "探索 imgmach",
       "contact": "联系我们",
       "language": "语言"
     }
@@ -154,7 +154,7 @@
     "og_locale": "ru_RU",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab создаёт продукты, с которыми проще сделать следующий шаг. Знакомьтесь с ImgMach для работы с изображениями, PDF и печатью в браузере.",
+      "description": "Serious Lab создаёт продукты, с которыми проще сделать следующий шаг. Знакомьтесь с imgmach для работы с изображениями, PDF и печатью в браузере.",
       "skip": "Перейти к содержанию",
       "navigation": "Основная навигация",
       "company_nav": "О компании",
@@ -178,8 +178,8 @@
       "print_link": "Открыть файл для печати",
       "print_alt": "Предпросмотр плаката со стыками и шестью пронумерованными листами A4",
       "product_label": "Флагманский продукт",
-      "product_body": "Если фото не проходит по размеру, страницы PDF нужно переставить или плакат не помещается на листе, откройте ImgMach. Работайте в браузере, а файлы обрабатываются на вашем устройстве. Доступно на 14 языках.",
-      "product_link": "Открыть ImgMach",
+      "product_body": "Если фото не проходит по размеру, страницы PDF нужно переставить или плакат не помещается на листе, откройте imgmach. Работайте в браузере, а файлы обрабатываются на вашем устройстве. Доступно на 14 языках.",
+      "product_link": "Открыть imgmach",
       "contact": "Контакты",
       "language": "Язык"
     }
@@ -191,7 +191,7 @@
     "og_locale": "es_ES",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab crea productos que facilitan el siguiente paso. Conoce ImgMach, nuestro producto para trabajar con imágenes, PDF e impresión en el navegador.",
+      "description": "Serious Lab crea productos que facilitan el siguiente paso. Conoce imgmach, nuestro producto para trabajar con imágenes, PDF e impresión en el navegador.",
       "skip": "Saltar al contenido",
       "navigation": "Navegación principal",
       "company_nav": "La empresa",
@@ -215,8 +215,8 @@
       "print_link": "Abrir el archivo de impresión",
       "print_alt": "Vista previa del póster con uniones y seis hojas A4 numeradas",
       "product_label": "Producto insignia",
-      "product_body": "Cuando una foto supera el límite de subida, necesitas reordenar un PDF o un póster no cabe en una hoja, abre ImgMach. Trabaja desde el navegador con archivos que se procesan en tu dispositivo. Disponible en 14 idiomas.",
-      "product_link": "Explorar ImgMach",
+      "product_body": "Cuando una foto supera el límite de subida, necesitas reordenar un PDF o un póster no cabe en una hoja, abre imgmach. Trabaja desde el navegador con archivos que se procesan en tu dispositivo. Disponible en 14 idiomas.",
+      "product_link": "Explorar imgmach",
       "contact": "Contacto",
       "language": "Idioma"
     }
@@ -228,7 +228,7 @@
     "og_locale": "pt_BR",
     "direction": "ltr",
     "copy": {
-      "description": "A Serious Lab cria produtos que facilitam o próximo passo. Conheça o ImgMach, nosso produto para trabalhar com imagens, PDFs e impressão no navegador.",
+      "description": "A Serious Lab cria produtos que facilitam o próximo passo. Conheça o imgmach, nosso produto para trabalhar com imagens, PDFs e impressão no navegador.",
       "skip": "Pular para o conteúdo",
       "navigation": "Navegação principal",
       "company_nav": "A empresa",
@@ -252,8 +252,8 @@
       "print_link": "Abrir o arquivo de impressão",
       "print_alt": "Prévia do pôster com linhas de junção e seis folhas A4 numeradas",
       "product_label": "Produto principal",
-      "product_body": "Quando uma foto precisa caber no limite de envio, um PDF precisa ser reorganizado ou um pôster não cabe em uma folha, abra o ImgMach. Trabalhe no navegador, com arquivos processados no seu dispositivo. Disponível em 14 idiomas.",
-      "product_link": "Explorar o ImgMach",
+      "product_body": "Quando uma foto precisa caber no limite de envio, um PDF precisa ser reorganizado ou um pôster não cabe em uma folha, abra o imgmach. Trabalhe no navegador, com arquivos processados no seu dispositivo. Disponível em 14 idiomas.",
+      "product_link": "Explorar o imgmach",
       "contact": "Contato",
       "language": "Idioma"
     }
@@ -265,7 +265,7 @@
     "og_locale": "de_DE",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab entwickelt Produkte, die den nächsten Schritt erleichtern. Lernen Sie ImgMach kennen, unser Produkt für Bilder, PDFs und Druck im Browser.",
+      "description": "Serious Lab entwickelt Produkte, die den nächsten Schritt erleichtern. Lernen Sie imgmach kennen, unser Produkt für Bilder, PDFs und Druck im Browser.",
       "skip": "Zum Inhalt springen",
       "navigation": "Hauptnavigation",
       "company_nav": "Unternehmen",
@@ -289,8 +289,8 @@
       "print_link": "Druckdatei öffnen",
       "print_alt": "Postervorschau mit Übergängen und sechs nummerierten A4-Blättern",
       "product_label": "Unser Hauptprodukt",
-      "product_body": "Wenn ein Foto für den Upload zu groß ist, die Seiten eines PDFs neu sortiert werden müssen oder ein Poster nicht auf ein Blatt passt, öffnen Sie ImgMach. Sie arbeiten im Browser, die Dateien werden auf Ihrem Gerät verarbeitet. In 14 Sprachen verfügbar.",
-      "product_link": "ImgMach entdecken",
+      "product_body": "Wenn ein Foto für den Upload zu groß ist, die Seiten eines PDFs neu sortiert werden müssen oder ein Poster nicht auf ein Blatt passt, öffnen Sie imgmach. Sie arbeiten im Browser, die Dateien werden auf Ihrem Gerät verarbeitet. In 14 Sprachen verfügbar.",
+      "product_link": "imgmach entdecken",
       "contact": "Kontakt",
       "language": "Sprache"
     }
@@ -302,7 +302,7 @@
     "og_locale": "fr_FR",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab crée des produits qui facilitent la suite. Découvrez ImgMach pour travailler avec des images, des PDF et des mises en page d’impression dans votre navigateur.",
+      "description": "Serious Lab crée des produits qui facilitent la suite. Découvrez imgmach pour travailler avec des images, des PDF et des mises en page d’impression dans votre navigateur.",
       "skip": "Aller au contenu",
       "navigation": "Navigation principale",
       "company_nav": "L’entreprise",
@@ -326,8 +326,8 @@
       "print_link": "Ouvrir le fichier d’impression",
       "print_alt": "Aperçu de l’affiche avec les raccords et six feuilles A4 numérotées",
       "product_label": "Produit phare",
-      "product_body": "Si une photo dépasse la taille autorisée, si un PDF doit être réorganisé ou si une affiche ne tient pas sur une feuille, ouvrez ImgMach. Travaillez dans votre navigateur avec des fichiers traités sur votre appareil. Disponible en 14 langues.",
-      "product_link": "Découvrir ImgMach",
+      "product_body": "Si une photo dépasse la taille autorisée, si un PDF doit être réorganisé ou si une affiche ne tient pas sur une feuille, ouvrez imgmach. Travaillez dans votre navigateur avec des fichiers traités sur votre appareil. Disponible en 14 langues.",
+      "product_link": "Découvrir imgmach",
       "contact": "Contact",
       "language": "Langue"
     }
@@ -339,7 +339,7 @@
     "og_locale": "id_ID",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab membuat produk yang memudahkan langkah berikutnya. Kenali ImgMach, produk kami untuk mengolah gambar, PDF, dan tata letak cetak di browser.",
+      "description": "Serious Lab membuat produk yang memudahkan langkah berikutnya. Kenali imgmach, produk kami untuk mengolah gambar, PDF, dan tata letak cetak di browser.",
       "skip": "Lewati ke konten",
       "navigation": "Navigasi utama",
       "company_nav": "Tentang kami",
@@ -363,8 +363,8 @@
       "print_link": "Buka berkas cetak",
       "print_alt": "Pratinjau poster dengan batas sambungan dan enam lembar A4 berlabel",
       "product_label": "Produk unggulan",
-      "product_body": "Saat ukuran foto melebihi batas unggah, halaman PDF perlu diurutkan ulang, atau poster terlalu besar untuk selembar kertas, buka ImgMach. Kerjakan langsung di browser dengan pemrosesan berkas di perangkat Anda. Tersedia dalam 14 bahasa.",
-      "product_link": "Jelajahi ImgMach",
+      "product_body": "Saat ukuran foto melebihi batas unggah, halaman PDF perlu diurutkan ulang, atau poster terlalu besar untuk selembar kertas, buka imgmach. Kerjakan langsung di browser dengan pemrosesan berkas di perangkat Anda. Tersedia dalam 14 bahasa.",
+      "product_link": "Jelajahi imgmach",
       "contact": "Kontak",
       "language": "Bahasa"
     }
@@ -376,7 +376,7 @@
     "og_locale": "vi_VN",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab xây dựng sản phẩm giúp bước tiếp theo trở nên dễ dàng hơn. Khám phá ImgMach để xử lý ảnh, PDF và bản in ngay trong trình duyệt.",
+      "description": "Serious Lab xây dựng sản phẩm giúp bước tiếp theo trở nên dễ dàng hơn. Khám phá imgmach để xử lý ảnh, PDF và bản in ngay trong trình duyệt.",
       "skip": "Chuyển đến nội dung",
       "navigation": "Điều hướng chính",
       "company_nav": "Công ty",
@@ -400,8 +400,8 @@
       "print_link": "Mở tệp in",
       "print_alt": "Bản xem trước áp phích với đường ghép và sáu tờ A4 được đánh số",
       "product_label": "Sản phẩm chủ lực",
-      "product_body": "Khi cần giảm dung lượng ảnh để tải lên, sắp xếp lại trang PDF hoặc in một áp phích lớn hơn một tờ giấy, hãy mở ImgMach. Làm việc ngay trong trình duyệt, với tệp được xử lý trên thiết bị của bạn. Hỗ trợ 14 ngôn ngữ.",
-      "product_link": "Khám phá ImgMach",
+      "product_body": "Khi cần giảm dung lượng ảnh để tải lên, sắp xếp lại trang PDF hoặc in một áp phích lớn hơn một tờ giấy, hãy mở imgmach. Làm việc ngay trong trình duyệt, với tệp được xử lý trên thiết bị của bạn. Hỗ trợ 14 ngôn ngữ.",
+      "product_link": "Khám phá imgmach",
       "contact": "Liên hệ",
       "language": "Ngôn ngữ"
     }
@@ -413,7 +413,7 @@
     "og_locale": "zh_TW",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab 開發讓下一步更容易的產品。認識我們的代表產品 ImgMach，在瀏覽器中處理圖片、PDF 和列印工作。",
+      "description": "Serious Lab 開發讓下一步更容易的產品。認識我們的代表產品 imgmach，在瀏覽器中處理圖片、PDF 和列印工作。",
       "skip": "跳至主要內容",
       "navigation": "主選單",
       "company_nav": "關於公司",
@@ -437,8 +437,8 @@
       "print_link": "開啟列印檔案",
       "print_alt": "顯示拼接邊界和六張 A4 紙張編號的海報預覽",
       "product_label": "代表產品",
-      "product_body": "需要讓照片符合上傳大小限制、調整 PDF 頁面順序，或將大張海報分頁列印時，打開 ImgMach 就能在瀏覽器中處理。檔案在你的裝置上處理，支援 14 種語言。",
-      "product_link": "探索 ImgMach",
+      "product_body": "需要讓照片符合上傳大小限制、調整 PDF 頁面順序，或將大張海報分頁列印時，打開 imgmach 就能在瀏覽器中處理。檔案在你的裝置上處理，支援 14 種語言。",
+      "product_link": "探索 imgmach",
       "contact": "聯絡我們",
       "language": "語言"
     }
@@ -450,7 +450,7 @@
     "og_locale": "hi_IN",
     "direction": "ltr",
     "copy": {
-      "description": "Serious Lab ऐसे उत्पाद बनाता है जो अगला कदम आसान बनाते हैं। ब्राउज़र में इमेज, PDF और प्रिंट लेआउट के लिए हमारे उत्पाद ImgMach को जानें।",
+      "description": "Serious Lab ऐसे उत्पाद बनाता है जो अगला कदम आसान बनाते हैं। ब्राउज़र में इमेज, PDF और प्रिंट लेआउट के लिए हमारे उत्पाद imgmach को जानें।",
       "skip": "मुख्य सामग्री पर जाएँ",
       "navigation": "मुख्य नेविगेशन",
       "company_nav": "कंपनी",
@@ -474,8 +474,8 @@
       "print_link": "प्रिंट फ़ाइल खोलें",
       "print_alt": "जोड़ने की रेखाओं और छह क्रमांकित A4 शीट के साथ पोस्टर का पूर्वावलोकन",
       "product_label": "प्रमुख उत्पाद",
-      "product_body": "जब फ़ोटो को अपलोड सीमा में लाना हो, PDF के पन्नों का क्रम बदलना हो या पोस्टर एक शीट में न समाए, तो ImgMach खोलें। सीधे ब्राउज़र में काम करें। फ़ाइलें आपके डिवाइस पर प्रोसेस होती हैं। 14 भाषाओं में उपलब्ध।",
-      "product_link": "ImgMach देखें",
+      "product_body": "जब फ़ोटो को अपलोड सीमा में लाना हो, PDF के पन्नों का क्रम बदलना हो या पोस्टर एक शीट में न समाए, तो imgmach खोलें। सीधे ब्राउज़र में काम करें। फ़ाइलें आपके डिवाइस पर प्रोसेस होती हैं। 14 भाषाओं में उपलब्ध।",
+      "product_link": "imgmach देखें",
       "contact": "संपर्क",
       "language": "भाषा"
     }
@@ -487,7 +487,7 @@
     "og_locale": "ar_AR",
     "direction": "rtl",
     "copy": {
-      "description": "تطوّر Serious Lab منتجات تجعل الخطوة التالية أسهل. تعرّف على ImgMach للعمل مع الصور وملفات PDF والطباعة مباشرةً في متصفحك.",
+      "description": "تطوّر Serious Lab منتجات تجعل الخطوة التالية أسهل. تعرّف على imgmach للعمل مع الصور وملفات PDF والطباعة مباشرةً في متصفحك.",
       "skip": "انتقل إلى المحتوى",
       "navigation": "التنقل الرئيسي",
       "company_nav": "عن الشركة",
@@ -511,8 +511,8 @@
       "print_link": "افتح ملف الطباعة",
       "print_alt": "معاينة الملصق مع خطوط الوصل وست أوراق A4 مرقّمة",
       "product_label": "منتجنا الرئيسي",
-      "product_body": "عندما تحتاج إلى تصغير صورة لتناسب حد الرفع، أو ترتيب صفحات PDF، أو طباعة ملصق أكبر من ورقة واحدة، افتح ImgMach. اعمل مباشرة في متصفحك، وتُعالج ملفاتك على جهازك. متاح بـ14 لغة.",
-      "product_link": "اكتشف ImgMach",
+      "product_body": "عندما تحتاج إلى تصغير صورة لتناسب حد الرفع، أو ترتيب صفحات PDF، أو طباعة ملصق أكبر من ورقة واحدة، افتح imgmach. اعمل مباشرة في متصفحك، وتُعالج ملفاتك على جهازك. متاح بـ14 لغة.",
+      "product_link": "اكتشف imgmach",
       "contact": "تواصل معنا",
       "language": "اللغة"
     }
