@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="$code" dir="$direction">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serious Lab — $slogan</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$site_url">
+$alternates
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Serious Lab">
+  <meta property="og:title" content="Serious Lab — $slogan">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$site_url">
+  <meta property="og:locale" content="$og_locale">
+  <meta property="og:image" content="https://serious-lab.com/assets/brand/need-things-collision.webp?v=need-things-1">
+  <meta name="theme-color" content="#101010">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900$extra_font&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=need-things-locales-1">
+</head>
+<body>
+  <a class="skip" href="#content">$skip</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="wordmark" dir="ltr" href="$locale_path">Serious Lab<span aria-hidden="true">.</span></a>
+      <nav aria-label="$navigation">
+        <a href="#company">$company_nav</a>
+        <a href="#work">$work_nav</a>
+        <a href="#imgmach">imgmach</a>
+$language_menu
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-image">
+        <source media="(max-width: 650px) and (orientation: portrait)" srcset="/assets/brand/need-things-collision-mobile.webp?v=need-things-1" width="960" height="1440">
+        <img src="/assets/brand/need-things-collision.webp?v=need-things-1" alt="" width="1774" height="887" fetchpriority="high">
+      </picture>
+      <h1 class="shell hero-title" id="hero-title" lang="$slogan_language" dir="ltr">$slogan</h1>
+    </section>
+
+    <section class="intro shell" id="company" aria-labelledby="company-title">
+      <p class="kicker">$company_label</p>
+      <div>
+        <h2 id="company-title">$company_title</h2>
+        <p>$company_body</p>
+      </div>
+    </section>
+
+    <section class="work shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="kicker">$work_nav</p>
+        <h2 id="work-title">$work_title</h2>
+      </div>
+
+      <div class="showcase">
+        <article class="example">
+          <div class="example-media imaging">
+            <img src="/assets/brand/landscape-original.webp?v=need-things-1" alt="$image_original_alt" width="1000" height="563" loading="lazy">
+            <img src="/assets/brand/landscape-vector.svg?v=need-things-1" alt="$image_result_alt" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="example-copy">
+            <h3>$image_title</h3>
+            <p>$image_body</p>
+            <a class="text-link" href="/assets/brand/landscape-vector.svg?v=need-things-1">$image_link <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="example">
+          <div class="example-media documents">
+            <img src="/assets/brand/document-page-1.webp?v=need-things-1" alt="$document_first_alt" width="622" height="880" loading="lazy">
+            <img src="/assets/brand/document-page-3.webp?v=need-things-1" alt="$document_third_alt" width="622" height="880" loading="lazy">
+          </div>
+          <div class="example-copy">
+            <h3>$document_title</h3>
+            <p>$document_body</p>
+            <a class="text-link" href="/assets/brand/document-sample.pdf?v=need-things-1">$document_link <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="example">
+          <div class="example-media printing">
+            <img src="/assets/brand/poster-preview.webp?v=need-things-1" alt="$print_alt" width="1136" height="782" loading="lazy">
+          </div>
+          <div class="example-copy">
+            <h3>$print_title</h3>
+            <p>$print_body</p>
+            <a class="text-link" href="/assets/brand/poster-a4.pdf?v=need-things-1">$print_link <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product" id="imgmach" aria-labelledby="imgmach-title">
+      <div class="shell product-inner">
+        <div>
+          <p class="kicker">$product_label</p>
+          <h2 id="imgmach-title" dir="ltr">imgmach<span aria-hidden="true">.</span></h2>
+        </div>
+        <div class="product-copy">
+          <p>$product_body</p>
+          <a class="button" href="$product_url">$product_link <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" dir="ltr" href="$locale_path">Serious Lab<span aria-hidden="true">.</span></a>
+      <a href="mailto:master@serious-lab.com">$contact</a>
+    </div>
+  </footer>
+</body>
+</html>
