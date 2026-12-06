@@ -6,6 +6,7 @@
     "og_locale": "en_US",
     "direction": "ltr",
     "copy": {
+      "slogan": "Need Things.",
       "description": "Serious Lab builds products that make the next step easier. Meet imgmach, our browser-based product for images, PDFs, and print.",
       "skip": "Skip to content",
       "navigation": "Main navigation",
@@ -43,6 +44,7 @@
     "og_locale": "ko_KR",
     "direction": "ltr",
     "copy": {
+      "slogan": "필요한 순간의 모든 것.",
       "description": "시리어스랩은 필요한 순간에 다음 단계를 쉽게 만드는 제품을 개발합니다. 브라우저에서 이미지·PDF·인쇄 작업을 돕는 대표 제품 imgmach를 만나보세요.",
       "skip": "본문으로 건너뛰기",
       "navigation": "주 메뉴",
@@ -80,6 +82,7 @@
     "og_locale": "ja_JP",
     "direction": "ltr",
     "copy": {
+      "slogan": "必要なときに、必要なものすべて。",
       "description": "Serious Labは、次の一歩を踏み出しやすくする製品を開発しています。画像、PDF、印刷をブラウザーで扱えるimgmachをご紹介します。",
       "skip": "本文へ移動",
       "navigation": "メインナビゲーション",
@@ -117,6 +120,7 @@
     "og_locale": "zh_CN",
     "direction": "ltr",
     "copy": {
+      "slogan": "你需要的一切，恰逢其时。",
       "description": "Serious Lab 开发让下一步更容易的产品。了解我们的代表产品 imgmach，在浏览器中处理图片、PDF 和打印任务。",
       "skip": "跳转到正文",
       "navigation": "主导航",
@@ -154,6 +158,7 @@
     "og_locale": "ru_RU",
     "direction": "ltr",
     "copy": {
+      "slogan": "Всё, что нужно. Когда нужно.",
       "description": "Serious Lab создаёт продукты, с которыми проще сделать следующий шаг. Знакомьтесь с imgmach для работы с изображениями, PDF и печатью в браузере.",
       "skip": "Перейти к содержанию",
       "navigation": "Основная навигация",
@@ -191,6 +196,7 @@
     "og_locale": "es_ES",
     "direction": "ltr",
     "copy": {
+      "slogan": "Todo lo necesario, en el momento justo.",
       "description": "Serious Lab crea productos que facilitan el siguiente paso. Conoce imgmach, nuestro producto para trabajar con imágenes, PDF e impresión en el navegador.",
       "skip": "Saltar al contenido",
       "navigation": "Navegación principal",
@@ -228,6 +234,7 @@
     "og_locale": "pt_BR",
     "direction": "ltr",
     "copy": {
+      "slogan": "Tudo o que você precisa, quando precisa.",
       "description": "A Serious Lab cria produtos que facilitam o próximo passo. Conheça o imgmach, nosso produto para trabalhar com imagens, PDFs e impressão no navegador.",
       "skip": "Pular para o conteúdo",
       "navigation": "Navegação principal",
@@ -265,6 +272,7 @@
     "og_locale": "de_DE",
     "direction": "ltr",
     "copy": {
+      "slogan": "Alles Nötige. Im richtigen Moment.",
       "description": "Serious Lab entwickelt Produkte, die den nächsten Schritt erleichtern. Lernen Sie imgmach kennen, unser Produkt für Bilder, PDFs und Druck im Browser.",
       "skip": "Zum Inhalt springen",
       "navigation": "Hauptnavigation",
@@ -302,6 +310,7 @@
     "og_locale": "fr_FR",
     "direction": "ltr",
     "copy": {
+      "slogan": "Tout ce qu’il vous faut, au bon moment.",
       "description": "Serious Lab crée des produits qui facilitent la suite. Découvrez imgmach pour travailler avec des images, des PDF et des mises en page d’impression dans votre navigateur.",
       "skip": "Aller au contenu",
       "navigation": "Navigation principale",
@@ -339,6 +348,7 @@
     "og_locale": "id_ID",
     "direction": "ltr",
     "copy": {
+      "slogan": "Semua yang Anda butuhkan, saat dibutuhkan.",
       "description": "Serious Lab membuat produk yang memudahkan langkah berikutnya. Kenali imgmach, produk kami untuk mengolah gambar, PDF, dan tata letak cetak di browser.",
       "skip": "Lewati ke konten",
       "navigation": "Navigasi utama",
@@ -376,6 +386,7 @@
     "og_locale": "vi_VN",
     "direction": "ltr",
     "copy": {
+      "slogan": "Mọi thứ bạn cần, đúng lúc.",
       "description": "Serious Lab xây dựng sản phẩm giúp bước tiếp theo trở nên dễ dàng hơn. Khám phá imgmach để xử lý ảnh, PDF và bản in ngay trong trình duyệt.",
       "skip": "Chuyển đến nội dung",
       "navigation": "Điều hướng chính",
@@ -413,6 +424,7 @@
     "og_locale": "zh_TW",
     "direction": "ltr",
     "copy": {
+      "slogan": "你需要的一切，適時而至。",
       "description": "Serious Lab 開發讓下一步更容易的產品。認識我們的代表產品 imgmach，在瀏覽器中處理圖片、PDF 和列印工作。",
       "skip": "跳至主要內容",
       "navigation": "主選單",
@@ -450,6 +462,7 @@
     "og_locale": "hi_IN",
     "direction": "ltr",
     "copy": {
+      "slogan": "जो चाहिए, जब चाहिए।",
       "description": "Serious Lab ऐसे उत्पाद बनाता है जो अगला कदम आसान बनाते हैं। ब्राउज़र में इमेज, PDF और प्रिंट लेआउट के लिए हमारे उत्पाद imgmach को जानें।",
       "skip": "मुख्य सामग्री पर जाएँ",
       "navigation": "मुख्य नेविगेशन",
@@ -487,6 +500,7 @@
     "og_locale": "ar_AR",
     "direction": "rtl",
     "copy": {
+      "slogan": "كل ما تحتاجه، حين تحتاجه.",
       "description": "تطوّر Serious Lab منتجات تجعل الخطوة التالية أسهل. تعرّف على imgmach للعمل مع الصور وملفات PDF والطباعة مباشرةً في متصفحك.",
       "skip": "انتقل إلى المحتوى",
       "navigation": "التنقل الرئيسي",
