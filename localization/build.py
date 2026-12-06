@@ -11,6 +11,14 @@ ORIGIN = "https://serious-lab.com"
 PRODUCT = "https://imgmach.com"
 LANGUAGES = json.loads((DIRECTORY / "homepage.json").read_text(encoding="utf-8"))
 SOURCE = Template((DIRECTORY / "homepage.html").read_text(encoding="utf-8"))
+HERO_FONTS = {
+    "ar": "Noto+Sans+Arabic",
+    "hi": "Noto+Sans+Devanagari",
+    "ja": "Noto+Sans+JP",
+    "ko": "Noto+Sans+KR",
+    "zh-Hans": "Noto+Sans+SC",
+    "zh-Hant": "Noto+Sans+TC",
+}
 
 
 def alternate_links():
@@ -49,6 +57,7 @@ def language_menu(current):
 
 for language in LANGUAGES:
     code, path = language["code"], language["path"]
+    hero_font = HERO_FONTS.get(code)
     values = {key: escape(value, quote=True) for key, value in language["copy"].items()}
     values.update(
         code=code,
@@ -59,9 +68,7 @@ for language in LANGUAGES:
         og_locale=language["og_locale"],
         alternates=alternate_links(),
         language_menu=language_menu(language),
-        slogan="필요한 순간의 모든 것." if code == "ko" else "Need Things.",
-        slogan_language="ko" if code == "ko" else "en",
-        extra_font="&amp;family=Noto+Sans+KR:wght@900" if code == "ko" else "",
+        extra_font=f"&amp;family={hero_font}:wght@900" if hero_font else "",
     )
     output = ROOT / path.strip("/") / "index.html"
     output.parent.mkdir(parents=True, exist_ok=True)
