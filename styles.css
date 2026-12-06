@@ -30,9 +30,9 @@ nav a { font-weight: 500; font-size: .875rem; }
 nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .35em; }
 .language { padding: .42rem .68rem; border: 1px solid #77716c; white-space: nowrap; }
 
-.hero { position: relative; display: grid; place-items: center; min-height: clamp(500px, calc(100svh - 76px), 1000px); background: #200b42; color: white; isolation: isolate; }
-.hero-image { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background: radial-gradient(ellipse at center, #11042048 0%, #11042020 48%, transparent 74%); }
+.hero { position: relative; display: grid; place-items: center; min-height: clamp(500px, calc(100svh - 76px), 1000px); background: #090f27; color: white; isolation: isolate; }
+.hero-image { position: absolute; inset: 0; z-index: -1; }
+.hero-image img { width: 100%; height: 100%; object-fit: cover; }
 .hero-title { padding-block: 48px; text-align: center; font-size: clamp(2.75rem, 13.4vw, 13rem); font-weight: 900; line-height: .98; letter-spacing: -.074em; text-wrap: balance; }
 
 .intro { display: grid; grid-template-columns: 1fr 2fr; gap: 26px; padding-block: clamp(68px, 9vw, 142px); }
