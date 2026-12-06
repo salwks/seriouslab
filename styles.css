@@ -33,7 +33,7 @@ nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset
 .hero { position: relative; display: grid; place-items: center; min-height: clamp(500px, calc(100svh - 76px), 1000px); background: #090f27; color: white; isolation: isolate; }
 .hero-image { position: absolute; inset: 0; z-index: -1; }
 .hero-image img { width: 100%; height: 100%; object-fit: cover; }
-.hero-title { padding-block: 48px; text-align: center; font-size: clamp(2.75rem, 13.4vw, 13rem); font-weight: 900; line-height: .98; letter-spacing: -.074em; text-wrap: balance; }
+.hero-title { padding-block: 48px; text-align: center; font-size: clamp(2.5rem, 10.3vw, 10.25rem); font-weight: 900; line-height: .98; letter-spacing: -.01em; text-wrap: balance; }
 
 .intro { display: grid; grid-template-columns: 1fr 2fr; gap: 26px; padding-block: clamp(68px, 9vw, 142px); }
 .intro > .kicker { padding-top: .6em; }
