@@ -75,7 +75,6 @@ h2 { font-size: clamp(2.65rem, 5.25vw, 5.8rem); font-weight: 600; line-height: 1
 .button { display: inline-flex; align-items: center; gap: 40px; margin-top: 24px; padding: 14px 18px; color: #211515; background: #ffc0ab; font-weight: 700; text-decoration: none; }
 .button:hover { background: white; }
 .footer-inner { min-height: 106px; padding-block: 20px; font-size: .87rem; }
-.footer-inner > span { color: #c4bcb5; }
 
 [lang="ko"] h1 { font-size: clamp(2.65rem, 5.8vw, 6.1rem); line-height: 1.13; }
 [lang="ko"] h1, [lang="ko"] h2, [lang="ko"] h3 { letter-spacing: -.065em; }
@@ -110,7 +109,6 @@ h2 { font-size: clamp(2.65rem, 5.25vw, 5.8rem); font-weight: 600; line-height: 1
   .example { display: block; }
   .example-copy { padding-top: 13px; }
   .footer-inner { flex-wrap: wrap; }
-  .footer-inner > span { order: 1; flex-basis: 100%; }
 }
 
 @media (max-width: 365px) {
