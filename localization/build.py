@@ -9,7 +9,7 @@ DIRECTORY = Path(__file__).resolve().parent
 ROOT = DIRECTORY.parent
 ORIGIN = "https://serious-lab.com"
 PRODUCT = "https://imgmach.com"
-GAMES = "https://game.serious-lab.com/"
+GAMES = "https://games.serious-lab.com/"
 # Game Field speaks Korean, English, Japanese and Simplified Chinese; other pages link to English
 GAME_LANG = {"ko": "ko", "ja": "ja", "zh-Hans": "zh", "zh-Hant": "zh"}
 LANGUAGES = json.loads((DIRECTORY / "homepage.json").read_text(encoding="utf-8"))
