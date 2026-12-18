@@ -9,6 +9,9 @@ DIRECTORY = Path(__file__).resolve().parent
 ROOT = DIRECTORY.parent
 ORIGIN = "https://serious-lab.com"
 PRODUCT = "https://imgmach.com"
+GAMES = "https://games.serious-lab.com/"
+# Game Field speaks Korean, English, Japanese and Simplified Chinese; other pages link to English
+GAME_LANG = {"ko": "ko", "ja": "ja", "zh-Hans": "zh", "zh-Hant": "zh"}
 LANGUAGES = json.loads((DIRECTORY / "homepage.json").read_text(encoding="utf-8"))
 SOURCE = Template((DIRECTORY / "homepage.html").read_text(encoding="utf-8"))
 HERO_FONTS = {
@@ -65,6 +68,7 @@ for language in LANGUAGES:
         direction=language.get("direction", "ltr"),
         site_url=ORIGIN + path,
         product_url=PRODUCT + path,
+        game_url=f"{GAMES}?lang={GAME_LANG.get(code, 'en')}",
         og_locale=language["og_locale"],
         alternates=alternate_links(),
         language_menu=language_menu(language),

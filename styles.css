@@ -78,6 +78,8 @@ h2 { font-size: clamp(2.65rem, 5.25vw, 5.8rem); font-weight: 600; line-height: 1
 .product { background: #151211; color: #fff; border-bottom: 1px solid #44352d; }
 .product-inner { display: grid; align-items: end; grid-template-columns: 1.3fr 1fr; gap: 28px; padding-block: clamp(63px, 9.5vw, 150px); }
 .product .kicker { color: #ffc0ab; margin-bottom: 14px; }
+.product.game { background: #10201f; border-bottom-color: #2c4743; }
+.product.game .kicker { color: #9fe0cf; }
 .product h2 { font-size: clamp(4.7rem, 12vw, 11rem); line-height: .94; letter-spacing: -.09em; }
 .product-copy p { margin-top: 0; color: #e4d5cd; }
 .button { display: inline-flex; align-items: center; gap: 40px; margin-top: 24px; padding: 14px 18px; color: #211515; background: #ffc0ab; font-weight: 700; text-decoration: none; }

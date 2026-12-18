@@ -34,7 +34,10 @@
       "product_body": "When a photo has to fit an upload limit, a PDF needs rearranging, or a poster is too big for one sheet, open imgmach. Work right in your browser, with files processed on your device. Available in 14 languages.",
       "product_link": "Explore imgmach",
       "contact": "Contact",
-      "language": "Language"
+      "language": "Language",
+      "game_label": "Games",
+      "game_body": "Game Field is a set of free browser games you play with your hands. Your webcam follows your fingers as you pick up and move 3D pieces: puzzles, mahjong, Go-Stop and more. A mouse works too, and the camera video never leaves your device.",
+      "game_link": "Play Game Field"
     }
   },
   {
@@ -72,7 +75,10 @@
       "product_body": "제출할 사진의 용량을 줄여야 할 때, PDF 페이지 순서를 바꿔야 할 때, 한 장에 담기 힘든 포스터를 인쇄할 때 imgmach를 열어보세요. 브라우저에서 바로 작업할 수 있고, 파일은 기기에서 처리됩니다. 14개 언어를 지원합니다.",
       "product_link": "imgmach 둘러보기",
       "contact": "문의하기",
-      "language": "언어"
+      "language": "언어",
+      "game_label": "게임",
+      "game_body": "Game Field는 손으로 직접 두는 무료 브라우저 게임 모음입니다. 웹캠이 손가락을 따라가며 3D 말과 조각을 집어 옮깁니다. 퍼즐, 마작, 고스톱 등을 즐길 수 있고 마우스로도 할 수 있습니다. 카메라 영상은 기기 밖으로 나가지 않습니다.",
+      "game_link": "Game Field 하러 가기"
     }
   },
   {
@@ -110,7 +116,10 @@
       "product_body": "写真を容量制限内に収めたいとき、PDFのページを並べ替えたいとき、1枚に収まらないポスターを印刷したいときは、imgmachを開いてください。ブラウザーで作業でき、ファイルは端末上で処理されます。14言語に対応しています。",
       "product_link": "imgmachを見る",
       "contact": "お問い合わせ",
-      "language": "言語"
+      "language": "言語",
+      "game_label": "ゲーム",
+      "game_body": "Game Fieldは、手で遊ぶ無料のブラウザゲーム集です。Webカメラが指の動きを追い、3Dの駒やピースをつまんで動かせます。パズル、麻雀、ゴーストップなど。マウスでも遊べ、カメラ映像が端末の外に出ることはありません。",
+      "game_link": "Game Fieldで遊ぶ"
     }
   },
   {
@@ -148,7 +157,10 @@
       "product_body": "需要把照片压到上传限制以内、调整 PDF 页序，或把大海报分成多页打印时，打开 imgmach 即可在浏览器中处理。文件在你的设备上处理，支持 14 种语言。",
       "product_link": "探索 imgmach",
       "contact": "联系我们",
-      "language": "语言"
+      "language": "语言",
+      "game_label": "游戏",
+      "game_body": "Game Field 是一组用双手来玩的免费网页游戏。摄像头追踪你的手指，让你拿起并移动 3D 棋子和拼块：谜题、麻将、花斗等。也可以用鼠标操作，摄像头画面不会离开你的设备。",
+      "game_link": "开始玩 Game Field"
     }
   },
   {
@@ -186,7 +198,10 @@
       "product_body": "Если фото не проходит по размеру, страницы PDF нужно переставить или плакат не помещается на листе, откройте imgmach. Работайте в браузере, а файлы обрабатываются на вашем устройстве. Доступно на 14 языках.",
       "product_link": "Открыть imgmach",
       "contact": "Контакты",
-      "language": "Язык"
+      "language": "Язык",
+      "game_label": "Игры",
+      "game_body": "Game Field — бесплатные браузерные игры, в которые играют руками. Веб-камера следит за пальцами, и вы берёте и передвигаете 3D-фигуры: головоломки, маджонг, го-стоп и другие. Можно играть и мышью, а видео с камеры не покидает ваше устройство.",
+      "game_link": "Играть в Game Field"
     }
   },
   {
@@ -224,7 +239,10 @@
       "product_body": "Cuando una foto supera el límite de subida, necesitas reordenar un PDF o un póster no cabe en una hoja, abre imgmach. Trabaja desde el navegador con archivos que se procesan en tu dispositivo. Disponible en 14 idiomas.",
       "product_link": "Explorar imgmach",
       "contact": "Contacto",
-      "language": "Idioma"
+      "language": "Idioma",
+      "game_label": "Juegos",
+      "game_body": "Game Field es una colección de juegos de navegador gratuitos que se juegan con las manos. La cámara web sigue tus dedos mientras tomas y mueves piezas en 3D: puzles, mahjong, Go-Stop y más. También funciona con ratón, y el vídeo de la cámara nunca sale de tu dispositivo.",
+      "game_link": "Jugar a Game Field"
     }
   },
   {
@@ -262,7 +280,10 @@
       "product_body": "Quando uma foto precisa caber no limite de envio, um PDF precisa ser reorganizado ou um pôster não cabe em uma folha, abra o imgmach. Trabalhe no navegador, com arquivos processados no seu dispositivo. Disponível em 14 idiomas.",
       "product_link": "Explorar o imgmach",
       "contact": "Contato",
-      "language": "Idioma"
+      "language": "Idioma",
+      "game_label": "Jogos",
+      "game_body": "Game Field é uma coleção de jogos gratuitos no navegador que você joga com as mãos. A webcam acompanha seus dedos enquanto você pega e move peças em 3D: quebra-cabeças, mahjong, Go-Stop e mais. Também funciona com mouse, e o vídeo da câmera nunca sai do seu dispositivo.",
+      "game_link": "Jogar Game Field"
     }
   },
   {
@@ -300,7 +321,10 @@
       "product_body": "Wenn ein Foto für den Upload zu groß ist, die Seiten eines PDFs neu sortiert werden müssen oder ein Poster nicht auf ein Blatt passt, öffnen Sie imgmach. Sie arbeiten im Browser, die Dateien werden auf Ihrem Gerät verarbeitet. In 14 Sprachen verfügbar.",
       "product_link": "imgmach entdecken",
       "contact": "Kontakt",
-      "language": "Sprache"
+      "language": "Sprache",
+      "game_label": "Spiele",
+      "game_body": "Game Field ist eine Sammlung kostenloser Browserspiele, die du mit den Händen spielst. Die Webcam folgt deinen Fingern, während du 3D-Figuren greifst und bewegst: Rätsel, Mahjong, Go-Stop und mehr. Eine Maus funktioniert auch, und das Kamerabild verlässt nie dein Gerät.",
+      "game_link": "Game Field spielen"
     }
   },
   {
@@ -338,7 +362,10 @@
       "product_body": "Si une photo dépasse la taille autorisée, si un PDF doit être réorganisé ou si une affiche ne tient pas sur une feuille, ouvrez imgmach. Travaillez dans votre navigateur avec des fichiers traités sur votre appareil. Disponible en 14 langues.",
       "product_link": "Découvrir imgmach",
       "contact": "Contact",
-      "language": "Langue"
+      "language": "Langue",
+      "game_label": "Jeux",
+      "game_body": "Game Field est un ensemble de jeux gratuits dans le navigateur, qui se jouent avec les mains. La webcam suit vos doigts pendant que vous saisissez et déplacez des pièces en 3D : casse-têtes, mahjong, Go-Stop et plus encore. La souris fonctionne aussi, et la vidéo de la caméra ne quitte jamais votre appareil.",
+      "game_link": "Jouer à Game Field"
     }
   },
   {
@@ -376,7 +403,10 @@
       "product_body": "Saat ukuran foto melebihi batas unggah, halaman PDF perlu diurutkan ulang, atau poster terlalu besar untuk selembar kertas, buka imgmach. Kerjakan langsung di browser dengan pemrosesan berkas di perangkat Anda. Tersedia dalam 14 bahasa.",
       "product_link": "Jelajahi imgmach",
       "contact": "Kontak",
-      "language": "Bahasa"
+      "language": "Bahasa",
+      "game_label": "Game",
+      "game_body": "Game Field adalah kumpulan game browser gratis yang dimainkan dengan tangan. Webcam mengikuti jari Anda saat Anda mengambil dan memindahkan bidak 3D: teka-teki, mahjong, Go-Stop, dan lainnya. Bisa juga dengan mouse, dan video kamera tidak pernah keluar dari perangkat Anda.",
+      "game_link": "Main Game Field"
     }
   },
   {
@@ -414,7 +444,10 @@
       "product_body": "Khi cần giảm dung lượng ảnh để tải lên, sắp xếp lại trang PDF hoặc in một áp phích lớn hơn một tờ giấy, hãy mở imgmach. Làm việc ngay trong trình duyệt, với tệp được xử lý trên thiết bị của bạn. Hỗ trợ 14 ngôn ngữ.",
       "product_link": "Khám phá imgmach",
       "contact": "Liên hệ",
-      "language": "Ngôn ngữ"
+      "language": "Ngôn ngữ",
+      "game_label": "Trò chơi",
+      "game_body": "Game Field là bộ trò chơi trình duyệt miễn phí chơi bằng tay. Webcam theo dõi ngón tay khi bạn nhặt và di chuyển các quân cờ 3D: câu đố, mạt chược, Go-Stop và nhiều hơn nữa. Bạn cũng có thể dùng chuột, và hình ảnh camera không bao giờ rời khỏi thiết bị của bạn.",
+      "game_link": "Chơi Game Field"
     }
   },
   {
@@ -452,7 +485,10 @@
       "product_body": "需要讓照片符合上傳大小限制、調整 PDF 頁面順序，或將大張海報分頁列印時，打開 imgmach 就能在瀏覽器中處理。檔案在你的裝置上處理，支援 14 種語言。",
       "product_link": "探索 imgmach",
       "contact": "聯絡我們",
-      "language": "語言"
+      "language": "語言",
+      "game_label": "遊戲",
+      "game_body": "Game Field 是一組用雙手來玩的免費網頁遊戲。攝影機追蹤你的手指，讓你拿起並移動 3D 棋子和拼塊：謎題、麻將、花鬥等。也可以用滑鼠操作，攝影機畫面不會離開你的裝置。",
+      "game_link": "開始玩 Game Field"
     }
   },
   {
@@ -490,7 +526,10 @@
       "product_body": "जब फ़ोटो को अपलोड सीमा में लाना हो, PDF के पन्नों का क्रम बदलना हो या पोस्टर एक शीट में न समाए, तो imgmach खोलें। सीधे ब्राउज़र में काम करें। फ़ाइलें आपके डिवाइस पर प्रोसेस होती हैं। 14 भाषाओं में उपलब्ध।",
       "product_link": "imgmach देखें",
       "contact": "संपर्क",
-      "language": "भाषा"
+      "language": "भाषा",
+      "game_label": "गेम",
+      "game_body": "Game Field मुफ़्त ब्राउज़र गेम्स का संग्रह है, जिन्हें आप अपने हाथों से खेलते हैं। वेबकैम आपकी उंगलियों का पीछा करता है और आप 3D मोहरे उठाकर चला सकते हैं: पहेलियाँ, महजोंग, गो-स्टॉप और भी बहुत कुछ। माउस से भी खेल सकते हैं, और कैमरे का वीडियो कभी आपके डिवाइस से बाहर नहीं जाता।",
+      "game_link": "Game Field खेलें"
     }
   },
   {
@@ -528,7 +567,10 @@
       "product_body": "عندما تحتاج إلى تصغير صورة لتناسب حد الرفع، أو ترتيب صفحات PDF، أو طباعة ملصق أكبر من ورقة واحدة، افتح imgmach. اعمل مباشرة في متصفحك، وتُعالج ملفاتك على جهازك. متاح بـ14 لغة.",
       "product_link": "اكتشف imgmach",
       "contact": "تواصل معنا",
-      "language": "اللغة"
+      "language": "اللغة",
+      "game_label": "ألعاب",
+      "game_body": "Game Field مجموعة من ألعاب المتصفح المجانية تلعبها بيديك. تتتبع كاميرا الويب أصابعك وأنت تلتقط القطع ثلاثية الأبعاد وتحركها: ألغاز وماهجونغ وغو-ستوب والمزيد. يمكنك اللعب بالفأرة أيضًا، ولا يغادر فيديو الكاميرا جهازك أبدًا.",
+      "game_link": "العب Game Field"
     }
   }
 ]
